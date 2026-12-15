@@ -6,3 +6,9 @@ Convenciones para nombrar el código
 - El código se organiza de forma modular, importando bloques de código reutilizables cuando sea necesario.
 - No se utilizan funciones de espera innecesarias que prolonguen la ejecución de las pruebas.
 - Se sigue una convención para nombrar las pruebas: los nombres comienzan con `test_` y describen claramente el escenario que se está probando. Los títulos de las pruebas se proporcionan en las instrucciones de la tarea.
+
+## Ejecución de las pruebas
+
+1. Iniciar el servidor desde la plataforma y copiar la URL en `data.py` (con `?lng=es` al final).
+2. Instalar las dependencias: `pip install -r requirements.txt`
+3. Ejecutar las pruebas: `pytest main.py`
